@@ -105,23 +105,23 @@ body,
 }
 
 .sh-hero-video {
-  filter: saturate(1.06) contrast(1.04) brightness(0.84);
+  transform: translateZ(0);
 }
 
 .sh-hero-vignette {
   background:
     linear-gradient(
       98deg,
-      rgba(6, 7, 11, 0.94) 0%,
-      rgba(16, 6, 11, 0.8) 44%,
-      rgba(62, 9, 25, 0.44) 74%,
-      rgba(6, 7, 11, 0.72) 100%
+      rgba(6, 7, 11, 0.95) 0%,
+      rgba(16, 6, 11, 0.84) 44%,
+      rgba(62, 9, 25, 0.54) 74%,
+      rgba(6, 7, 11, 0.78) 100%
     ),
     linear-gradient(
       180deg,
-      rgba(6, 7, 11, 0.44) 0%,
-      rgba(6, 7, 11, 0.14) 40%,
-      rgba(6, 7, 11, 0.9) 100%
+      rgba(6, 7, 11, 0.5) 0%,
+      rgba(6, 7, 11, 0.22) 40%,
+      rgba(6, 7, 11, 0.92) 100%
     );
 }
 

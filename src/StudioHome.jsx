@@ -60,15 +60,14 @@ export function StudioHome() {
         if (!innerStage) return;
 
         gsap.to(innerStage, {
-          scale: 0.968,
-          opacity: 0.56,
-          yPercent: -3,
+          opacity: 0.72,
+          y: -18,
           ease: 'none',
           scrollTrigger: {
             trigger: nextSection,
             start: 'top bottom',
-            end: 'top 18%',
-            scrub: 0.55,
+            end: 'top 25%',
+            scrub: true,
             invalidateOnRefresh: true,
           },
         });

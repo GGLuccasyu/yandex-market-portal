@@ -223,7 +223,7 @@ export default function FulfillmentGlobeCanvas({ mode, modes }) {
 
     const width = Math.max(host.clientWidth || 300, 1);
     const height = Math.max(host.clientHeight || 300, 1);
-    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.5));
     renderer.setSize(width, height, false);
     renderer.setClearColor(0x000000, 0);
     renderer.domElement.style.width = '100%';
@@ -256,7 +256,7 @@ export default function FulfillmentGlobeCanvas({ mode, modes }) {
     };
 
     // 1. Monochrome dark globe core
-    const coreGeo = new THREE.SphereGeometry(1, 48, 48);
+    const coreGeo = new THREE.SphereGeometry(1, 36, 36);
     const coreMat = new THREE.MeshStandardMaterial({
       color: 0x0c0c10,
       roughness: 0.92,
@@ -268,7 +268,7 @@ export default function FulfillmentGlobeCanvas({ mode, modes }) {
     disposables.materials.push(coreMat);
 
     // 2. Subtle Yandex Market burgundy-flame Fresnel backside rim halo
-    const haloGeo = new THREE.SphereGeometry(1.12, 48, 48);
+    const haloGeo = new THREE.SphereGeometry(1.12, 36, 36);
     const haloMat = new THREE.ShaderMaterial({
       side: THREE.BackSide,
       transparent: true,
@@ -305,8 +305,8 @@ export default function FulfillmentGlobeCanvas({ mode, modes }) {
     disposables.geometries.push(haloGeo);
     disposables.materials.push(haloMat);
 
-    // 3. Procedural Fibonacci sphere dot-matrix (2,800 points)
-    const dotCount = 2800;
+    // 3. Procedural Fibonacci sphere dot-matrix (1,800 points — smooth 60fps on Retina)
+    const dotCount = 1800;
     const dotPositions = new Float32Array(dotCount * 3);
     const dotColors = new Float32Array(dotCount * 3);
     const goldenAngle = Math.PI * (3 - Math.sqrt(5));
@@ -705,7 +705,7 @@ export default function FulfillmentGlobeCanvas({ mode, modes }) {
       const nextH = Math.max(Math.floor(rect?.height || host.clientHeight || 300), 1);
       camera.aspect = nextW / nextH;
       camera.updateProjectionMatrix();
-      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.5));
       renderer.setSize(nextW, nextH, false);
       renderOnce();
     });

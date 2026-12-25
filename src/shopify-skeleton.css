@@ -123,23 +123,23 @@ a {
   left: 0;
   right: 0;
   z-index: 70;
-  transition: background-color 0.28s var(--ease-standard), border-color 0.28s var(--ease-standard), backdrop-filter 0.28s var(--ease-standard);
+  transition: background-color 0.22s var(--ease-standard), border-color 0.22s var(--ease-standard);
   background: transparent;
   border-bottom: 1px solid transparent;
 }
 
 .sh-header.is-scrolled,
 .sh-header.is-open {
-  background: rgba(9, 9, 11, 0.88);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
+  background: rgba(8, 9, 14, 0.94);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
   border-bottom-color: var(--border-hairline-dark);
 }
 
 .sh-header.is-light {
-  background: rgba(255, 255, 255, 0.92);
-  backdrop-filter: blur(18px);
-  -webkit-backdrop-filter: blur(18px);
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
   border-bottom-color: var(--border-hairline-light);
   color: var(--ink-on-light);
 }
@@ -565,8 +565,9 @@ a {
   border-radius: var(--radius-sheet) var(--radius-sheet) 0 0;
   margin-top: calc(-1 * var(--sheet-overlap));
   padding: 96px 0 132px;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1), var(--shadow-sheet);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1), 0 -14px 36px rgba(0, 0, 0, 0.5);
   isolation: isolate;
+  contain: layout paint;
 }
 .sh-sheet-1 { background: var(--surface-sheet-1); z-index: 10; }
 .sh-sheet-2 { background: var(--surface-sheet-2); z-index: 20; }
@@ -574,7 +575,7 @@ a {
 .sh-sheet-4 { background: var(--surface-sheet-4); z-index: 40; padding-bottom: 72px; }
 
 .sh-sheet-stage {
-  will-change: transform, opacity;
+  position: relative;
 }
 
 .sh-eyebrow {
