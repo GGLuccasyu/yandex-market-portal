@@ -1,0 +1,714 @@
+/* ==========================================================================
+   Yandex Market Official Brand Theme (Approved Theme 2 — High-Tension Gradient)
+   Official SVG Logo Brand Pair:
+   - Flame Orange-Red:  #FE4214  (--ym-flame)
+   - Deep Burgundy:     #50091F  (--ym-burgundy)
+   - Void Canvas:       #06070B  (--ym-void)
+   Uses full-bleed edge-to-edge Hero & full-width sticky header with Young Con
+   high-saturation gradient sheet rhythm and crisp white/black inlay cards.
+   ========================================================================== */
+
+:root {
+  --ym-flame: #fe4214;
+  --ym-flame-hover: #e13208;
+  --ym-flame-soft: rgba(254, 66, 20, 0.14);
+  --ym-flame-glow: rgba(254, 66, 20, 0.34);
+  --ym-burgundy: #50091f;
+  --ym-burgundy-mid: #2b0612;
+  --ym-burgundy-deep: #15060b;
+  --ym-void: #06070b;
+
+  --bg-void: var(--ym-void);
+  --brand-signal-dot: var(--ym-flame);
+  --brand-orange: var(--ym-flame);
+  --brand-orange-hover: var(--ym-flame-hover);
+  --brand-burgundy: var(--ym-burgundy);
+  --brand-link: var(--ym-burgundy);
+}
+
+html,
+body,
+.sh-root {
+  background: var(--ym-void);
+}
+
+.sh-root.is-kb-route {
+  background: #fafafa;
+}
+
+/* ==========================================================================
+   1. Full-Width Sticky Header (Original Edge-to-Edge Geometry + Brand Accents)
+   ========================================================================== */
+.sh-header.is-scrolled,
+.sh-header.is-open {
+  background: rgba(8, 9, 14, 0.9);
+  border-bottom-color: rgba(255, 255, 255, 0.1);
+}
+
+.sh-header.is-light {
+  background: rgba(255, 255, 255, 0.94);
+  border-bottom-color: rgba(80, 9, 31, 0.1);
+}
+
+.sh-nav-trigger:hover,
+.sh-nav-trigger[aria-expanded='true'] {
+  color: var(--ym-flame);
+  opacity: 1;
+  background: rgba(254, 66, 20, 0.11);
+}
+
+.sh-header.is-light .sh-nav-trigger:hover,
+.sh-header.is-light .sh-nav-trigger[aria-expanded='true'] {
+  color: var(--ym-flame);
+  background: rgba(254, 66, 20, 0.08);
+}
+
+.sh-header:not(.is-light) .sh-btn-pill-primary {
+  background: #ffffff;
+  color: #06070b;
+}
+
+.sh-header:not(.is-light) .sh-btn-pill-primary:hover {
+  background: var(--ym-flame);
+  color: #ffffff;
+}
+
+.sh-header.is-light .sh-btn-pill-primary {
+  background: var(--ym-flame);
+  color: #ffffff;
+}
+
+.sh-header.is-light .sh-btn-pill-primary:hover {
+  background: var(--ym-burgundy);
+  color: #ffffff;
+}
+
+.sh-header:not(.is-light) .sh-menu-featured {
+  background: linear-gradient(145deg, rgba(80, 9, 31, 0.68) 0%, rgba(14, 9, 13, 0.94) 100%);
+  border-color: rgba(254, 66, 20, 0.28);
+}
+
+.sh-header:not(.is-light) .sh-menu-featured-badge {
+  background: var(--ym-flame);
+  color: #ffffff;
+}
+
+.sh-header:not(.is-light) .sh-menu-featured-cta {
+  color: #ff8c6b;
+}
+
+/* ==========================================================================
+   2. Full-Bleed Edge-to-Edge Hero + Directional Summit Video Scrim
+   ========================================================================== */
+.sh-hero {
+  background: #0a0609;
+}
+
+.sh-hero-video {
+  filter: saturate(1.06) contrast(1.04) brightness(0.84);
+}
+
+.sh-hero-vignette {
+  background:
+    linear-gradient(
+      98deg,
+      rgba(6, 7, 11, 0.94) 0%,
+      rgba(16, 6, 11, 0.8) 44%,
+      rgba(62, 9, 25, 0.44) 74%,
+      rgba(6, 7, 11, 0.72) 100%
+    ),
+    linear-gradient(
+      180deg,
+      rgba(6, 7, 11, 0.44) 0%,
+      rgba(6, 7, 11, 0.14) 40%,
+      rgba(6, 7, 11, 0.9) 100%
+    );
+}
+
+.sh-eyebrow-dot {
+  background: var(--ym-flame);
+  box-shadow: 0 0 12px var(--ym-flame-glow);
+}
+
+.sh-rotator-word {
+  color: #ff5b2e;
+  text-shadow: 0 12px 40px rgba(254, 66, 20, 0.42);
+}
+
+.sh-hero-metrics {
+  border-top-color: rgba(255, 255, 255, 0.15);
+}
+
+/* Crisp white primary CTA pill on dark full-bleed hero */
+.sh-cta-hero-primary {
+  background: #ffffff;
+  color: #06070b;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.42);
+}
+
+.sh-cta-hero-primary:hover {
+  background: var(--ym-flame);
+  color: #ffffff;
+}
+
+/* ==========================================================================
+   3. High-Tension Brand Sheet Alternation Rhythm
+      Screen 2 (Flame->Burgundy Sheet) -> Screen 3/4 (Void Black)
+      -> Screen 5 Finance (Flame->Burgundy Sheet) -> Screen 6 (Void Black + Brand Closing Band)
+   ========================================================================== */
+.sh-sheet-1 {
+  background:
+    radial-gradient(112% 95% at 88% 14%, #ff6c3b 0%, #fe4214 35%, #961224 70%, #50091f 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.34), var(--shadow-sheet);
+}
+
+.sh-sheet-1 .sh-eyebrow {
+  color: rgba(255, 255, 255, 0.94);
+}
+
+.sh-sheet-1 .sh-eyebrow-dot {
+  background: #ffffff;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.6);
+}
+
+.sh-sheet-1 .sh-stream-tab {
+  color: rgba(255, 255, 255, 0.62);
+}
+
+.sh-sheet-1 .sh-stream-tab:hover {
+  color: rgba(255, 255, 255, 0.94);
+}
+
+.sh-sheet-1 .sh-stream-tab.is-active {
+  color: #ffffff;
+  text-shadow: 0 4px 20px rgba(80, 9, 31, 0.34);
+}
+
+.sh-sheet-1 .sh-tab-progress-track {
+  background: rgba(6, 7, 11, 0.26);
+}
+
+.sh-sheet-1 .sh-tab-progress-bar {
+  background: #ffffff;
+}
+
+.sh-sheet-1 .sh-collage-card {
+  background: #0a0b10;
+  border-color: rgba(255, 255, 255, 0.2);
+  box-shadow: 0 22px 54px rgba(34, 4, 14, 0.45);
+}
+
+.sh-sheet-1 .sh-overlay-chip {
+  background: var(--ym-flame);
+  color: #ffffff;
+}
+
+.sh-sheet-1 .sh-collage-jump:hover {
+  color: var(--ym-flame);
+}
+
+/* Screen 3 & 4: Void Black Breathing Rhythm + Flame Accents */
+.sh-sheet-2 {
+  background: #090a0f;
+}
+
+.sh-sheet-3 {
+  background: var(--ym-void);
+}
+
+.sh-sheet-4 {
+  background: #090a0f;
+}
+
+.ui-mig-badge,
+.ui-payout-badge {
+  background: var(--ym-flame);
+  color: #ffffff;
+}
+
+.ui-mig-progress i {
+  background: var(--ym-flame);
+}
+
+.ui-orbit-ring-1 {
+  border-color: rgba(254, 66, 20, 0.42);
+}
+
+.ui-orbit-ring-2 {
+  border-color: rgba(254, 66, 20, 0.22);
+}
+
+.ui-orbit-core {
+  background: #ffffff;
+  color: var(--ym-burgundy);
+  box-shadow:
+    0 0 0 8px rgba(254, 66, 20, 0.16),
+    0 14px 34px rgba(0, 0, 0, 0.56);
+}
+
+.ui-orbit-pill:hover,
+.ui-orbit-pill.is-active {
+  background: var(--ym-flame);
+  color: #ffffff;
+  border-color: var(--ym-flame);
+}
+
+.ui-payout-date.is-active {
+  background: var(--ym-burgundy);
+  color: #ffffff;
+}
+
+.sh-bento-link {
+  color: #ffffff;
+}
+
+.sh-bento-link:hover {
+  color: #ff8c6b;
+}
+
+/* Screen 4: 3D Globe Glow & Spec Card */
+.sh-globe-panel {
+  background:
+    radial-gradient(circle at 54% 48%, rgba(80, 9, 31, 0.52), transparent 54%),
+    radial-gradient(circle at 54% 48%, rgba(254, 66, 20, 0.14), transparent 36%),
+    #0b0c12;
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+.sh-mode-btn.is-active {
+  background: #ffffff;
+  border-color: #ffffff;
+  color: #06070b;
+  box-shadow: 0 12px 32px rgba(254, 66, 20, 0.18);
+}
+
+.sh-mode-btn.is-active .sh-mode-code {
+  color: var(--ym-flame);
+  opacity: 1;
+}
+
+.sh-spec-pill {
+  background: var(--ym-flame);
+  color: #ffffff;
+}
+
+.sh-spec-action {
+  background: var(--ym-burgundy);
+  color: #ffffff;
+}
+
+.sh-spec-action:hover {
+  background: var(--ym-flame);
+}
+
+/* Screen 5 Finance: Second High-Saturation Brand Sheet (Obsidian Left + Pure White Right) */
+.sh-sheet-finance {
+  background:
+    radial-gradient(108% 92% at 86% 12%, #ff6536 0%, #fe4214 34%, #941123 68%, #50091f 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.3), var(--shadow-sheet);
+}
+
+.sh-sheet-finance .sh-eyebrow {
+  color: #ffffff;
+}
+
+.sh-sheet-finance .sh-eyebrow-dot {
+  background: #ffffff;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.55);
+}
+
+.sh-sheet-finance .sh-section-sub {
+  color: rgba(255, 255, 255, 0.96);
+}
+
+.sh-sheet-finance .sh-fin-scope-pills span {
+  background: rgba(6, 7, 11, 0.34);
+  border-color: rgba(255, 255, 255, 0.24);
+  color: #ffffff;
+}
+
+.sh-sheet-finance .sh-fin-top-link {
+  background: #06070b;
+  border-color: #06070b;
+  color: #ffffff;
+}
+
+.sh-sheet-finance .sh-fin-top-link:hover {
+  background: #ffffff;
+  border-color: #ffffff;
+  color: #06070b;
+}
+
+.sh-fin-precision-panel {
+  background: #090a0f;
+  border-color: rgba(255, 255, 255, 0.14);
+  box-shadow: 0 24px 60px rgba(28, 3, 12, 0.45);
+}
+
+.sh-fin-pflow-item.is-active {
+  background: rgba(254, 66, 20, 0.14);
+  border-color: rgba(254, 66, 20, 0.55);
+}
+
+.sh-fin-pflow-item.is-active .sh-fin-pflow-num {
+  background: var(--ym-flame);
+  color: #ffffff;
+}
+
+.sh-fin-threshold-bar svg {
+  color: var(--ym-flame);
+}
+
+.sh-fin-ledger-card {
+  box-shadow: 0 24px 60px rgba(28, 3, 12, 0.42);
+}
+
+.sh-fin-case-tab.is-active,
+.sh-fin-case-badge-dark {
+  background: var(--ym-flame);
+  color: #ffffff;
+}
+
+/* Screen 6 Onboarding & Brand Closing Bookend */
+.sh-step-item.is-active .sh-step-num {
+  color: var(--ym-flame);
+}
+
+.sh-step-guide-btn {
+  color: #ff8c6b;
+}
+
+.sh-seller-rail-mark,
+.sh-seller-rail-dot.is-active,
+.sh-seller-check {
+  background: var(--ym-flame);
+  color: #ffffff;
+}
+
+.sh-closing-band {
+  background: linear-gradient(124deg, #50091f 0%, #ad1724 52%, #fe4214 100%);
+  color: #ffffff;
+  box-shadow: 0 24px 64px rgba(80, 9, 31, 0.45);
+}
+
+.sh-closing-band p {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.sh-btn-dark-pill {
+  background: #ffffff;
+  color: #06070b;
+}
+
+.sh-btn-dark-pill:hover {
+  background: #06070b;
+  color: #ffffff;
+}
+
+.sh-btn-light-outline {
+  border-color: rgba(255, 255, 255, 0.85);
+  color: #ffffff;
+}
+
+.sh-btn-light-outline:hover {
+  background: rgba(255, 255, 255, 0.14);
+}
+
+/* Reset Footer bottom padding now that the preview dock is removed */
+.sh-footer {
+  padding-bottom: 40px;
+}
+
+/* Modals Brand Accents */
+.sh-modal {
+  background: #10090d;
+  border-color: rgba(254, 66, 20, 0.25);
+}
+
+.sh-channel-cta {
+  background: var(--ym-flame);
+  color: #ffffff;
+}
+
+.sh-channel-cta:hover {
+  background: var(--ym-flame-hover);
+}
+
+.sh-fin-check-btn.is-checked {
+  border-color: rgba(254, 66, 20, 0.45);
+  background: rgba(254, 66, 20, 0.1);
+}
+
+.sh-fin-check-btn.is-checked .sh-fin-check-box,
+.sh-fin-store-pills button.is-active {
+  background: var(--ym-flame);
+  border-color: var(--ym-flame);
+  color: #ffffff;
+}
+
+/* ==========================================================================
+   4. Secondary Pages (/finance & /library) — Crisp Light Reading + Brand Accent
+   ========================================================================== */
+.sh-fin-page-hero,
+.sh-fin-page-closing {
+  background:
+    radial-gradient(circle at 90% 14%, rgba(254, 66, 20, 0.34), transparent 44%),
+    linear-gradient(134deg, #50091f 0%, #24050f 62%, #0c080b 100%);
+  box-shadow: 0 22px 54px rgba(80, 9, 31, 0.16);
+}
+
+.sh-fin-page-hero .sh-cta-hero-primary,
+.sh-fin-page-closing .sh-cta-hero-primary {
+  background: var(--ym-flame);
+  color: #ffffff;
+}
+
+.sh-fin-page-hero .sh-cta-hero-primary:hover,
+.sh-fin-page-closing .sh-cta-hero-primary:hover {
+  background: var(--ym-flame-hover);
+}
+
+.sh-fin-page-num {
+  color: var(--ym-flame);
+}
+
+.sh-fin-page .sh-fin-calc-badge {
+  background: var(--ym-burgundy);
+}
+
+.sh-fin-page .sh-fin-slider-wrap input[type='range'] {
+  background: linear-gradient(
+    to right,
+    var(--ym-flame) 0%,
+    var(--ym-flame) var(--slider-pct, 10%),
+    #e4e4e7 var(--slider-pct, 10%),
+    #e4e4e7 100%
+  );
+}
+
+.sh-fin-page .sh-fin-slider-wrap input[type='range']::-webkit-slider-thumb {
+  background: var(--ym-flame);
+}
+
+.sh-fin-page .sh-fin-preset-pill.is-active {
+  background: var(--ym-flame);
+  border-color: var(--ym-flame);
+  color: #ffffff;
+}
+
+.sh-fin-page .sh-fin-limit-box {
+  background: linear-gradient(135deg, #50091f 0%, #1d060e 100%);
+}
+
+.sh-fin-page .sh-fin-spec-table thead th {
+  background: var(--ym-burgundy);
+}
+
+.sh-fin-page .sh-fin-spec-table tbody tr.is-highlight {
+  background: #fff5f2;
+}
+
+.sh-fin-page .sh-fin-spec-table tbody tr.is-highlight th {
+  box-shadow: inset 3px 0 0 var(--ym-flame);
+  color: var(--ym-burgundy);
+}
+
+.sh-fin-page .sh-fin-rule-idx {
+  background: var(--ym-flame);
+}
+
+.sh-fin-page .sh-fin-info-card.is-dark-surface {
+  background: linear-gradient(155deg, #3b0818 0%, #12070c 100%);
+  border-color: #3b0818;
+}
+
+.sh-fin-page .sh-fin-selfcheck-chip.is-checked {
+  background: #fff5f2;
+  border-color: var(--ym-flame);
+}
+
+.sh-fin-page .sh-fin-selfcheck-chip.is-checked .sh-fin-selfcheck-mark {
+  background: var(--ym-flame);
+  border-color: var(--ym-flame);
+}
+
+.sh-fin-page .sh-btn-dark-pill {
+  background: var(--ym-flame);
+  color: #ffffff;
+}
+
+.sh-fin-page .sh-btn-dark-pill:hover {
+  background: var(--ym-burgundy);
+}
+
+.sh-fin-page .sh-fin-case-try-light:hover {
+  background: var(--ym-flame);
+  border-color: var(--ym-flame);
+  color: #ffffff;
+}
+
+/* Knowledge Base Brand Touchpoints */
+.kb-agent-dock {
+  background:
+    radial-gradient(circle at 92% 10%, rgba(254, 66, 20, 0.26), transparent 44%),
+    linear-gradient(135deg, #50091f 0%, #1e060e 65%, #0c080b 100%);
+}
+
+.kb-agent-submit {
+  background: var(--ym-flame);
+  color: #ffffff;
+}
+
+.kb-agent-submit:hover {
+  background: var(--ym-flame-hover);
+}
+
+.kb-agent-chip:hover {
+  background: var(--ym-flame);
+  border-color: var(--ym-flame);
+  color: #ffffff;
+}
+
+.kb-agent-jump:not(.is-secondary) {
+  background: var(--ym-burgundy);
+}
+
+.kb-agent-jump:not(.is-secondary):hover {
+  background: var(--ym-flame);
+}
+
+/* Point-locked brand film. The video carries its own grading and the right
+   side stays clear. Other hero media still use the original event scrim. */
+.sh-hero[data-video-layout="point-locked"] {
+  background: var(--ym-void);
+}
+
+.sh-hero[data-video-layout="point-locked"] .sh-hero-video:not(.is-monochrome) {
+  filter: none;
+}
+
+.sh-hero[data-video-layout="point-locked"] .sh-hero-vignette {
+  background: linear-gradient(90deg, rgba(6,7,11,.94), rgba(6,7,11,.80) 44%, transparent 62%),
+              linear-gradient(180deg, rgba(6,7,11,.70), transparent 17%, transparent 82%, rgba(6,7,11,.90));
+}
+
+@media (min-width: 769px) {
+  .sh-hero[data-video-layout="point-locked"] .sh-hero-backdrop {
+    container-type: size;
+    overflow: hidden;
+  }
+
+  /* The normal 1440 × 864 and 1920 × 920 stages retain centered cover.
+     Cap cropping on portrait tablets and ultrawide monitors. */
+  @container (aspect-ratio < 13 / 8) {
+    .sh-hero[data-video-layout="point-locked"] .sh-hero-video {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      height: 56.25cqw;
+      mask-image: linear-gradient(180deg, transparent, black 14%, black 82%, transparent);
+    }
+  }
+
+  @container (aspect-ratio > 21 / 10) {
+    .sh-hero[data-video-layout="point-locked"] .sh-hero-video {
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 208cqh;
+      mask-image: linear-gradient(90deg, transparent, black 5%, black 95%, transparent);
+    }
+  }
+
+  .sh-hero[data-video-layout="point-locked"] .sh-hero-copy {
+    max-width: min(940px, calc(58vw - max(var(--gutter-desktop), 50vw - 720px)));
+  }
+
+  .sh-hero[data-video-layout="point-locked"] .sh-rotator-word {
+    font-size: .90em;
+  }
+}
+
+/* Keep the C frame at its natural ratio. Its painted interval begins 800/1080
+   of the displayed width above the bottom. Reserve that space below the copy. */
+@media (max-width: 768px) {
+  .sh-hero[data-video-layout="point-locked"] {
+    --film-width: min(100vw, 475px);
+    align-items: flex-start;
+    min-height: min(96svh, 920px);
+    padding-top: calc(var(--header-height) + 18px);
+    padding-bottom: calc(var(--sheet-overlap) + 58px + var(--film-width) * 800 / 1080);
+  }
+
+  .sh-hero[data-video-layout="point-locked"] .sh-hero-backdrop {
+    overflow: hidden;
+  }
+
+  .sh-hero[data-video-layout="point-locked"] .sh-hero-video {
+    position: absolute;
+    bottom: calc(var(--sheet-overlap) + 38px);
+    left: 50%;
+    transform: translateX(-50%);
+    width: var(--film-width);
+    height: auto;
+    aspect-ratio: 9 / 16;
+    mask-image: linear-gradient(90deg, transparent, black 8%, black 92%, transparent);
+  }
+
+  .sh-hero[data-video-layout="point-locked"] .sh-hero-vignette {
+    background: linear-gradient(to top, var(--ym-void) 0,
+      transparent calc(var(--film-width) * .08), transparent calc(var(--film-width) * .74),
+      var(--ym-void) calc(var(--film-width) * 1.08));
+    bottom: calc(var(--sheet-overlap) + 38px);
+  }
+
+  .sh-hero[data-video-layout="point-locked"] .sh-eyebrow {
+    font-size: clamp(9px, 2.5vw, 11px);
+    letter-spacing: .085em;
+    margin-bottom: 12px;
+  }
+
+  .sh-hero[data-video-layout="point-locked"] .sh-hero-h1 {
+    font-size: clamp(21px, 7.45vw, 40px);
+    margin-bottom: 14px;
+  }
+
+  .sh-hero[data-video-layout="point-locked"] .sh-rotator-window {
+    height: 1.20em;
+  }
+
+  .sh-hero[data-video-layout="point-locked"] .sh-hero-lead {
+    font-size: clamp(14px, 2.4vw, 16px);
+    line-height: 1.55;
+    margin-bottom: 18px;
+  }
+
+  .sh-hero[data-video-layout="point-locked"] .sh-hero-ctas {
+    flex-direction: row;
+    gap: 8px;
+  }
+
+  .sh-hero[data-video-layout="point-locked"] .sh-hero-ctas button {
+    flex: 1;
+    height: 44px;
+    gap: 6px;
+    padding: 0 4px;
+    font-size: clamp(13px, 3.5vw, 16px);
+    white-space: nowrap;
+  }
+
+  .sh-hero[data-video-layout="point-locked"] .sh-hero-metrics {
+    margin-top: 18px;
+    padding-top: 14px;
+    gap: 10px;
+  }
+
+  .sh-hero[data-video-layout="point-locked"] .sh-hero-metric strong {
+    font-size: 20px;
+  }
+
+  .sh-hero[data-video-layout="point-locked"] .sh-hero-metric span {
+    font-size: 11px;
+    margin-top: 2px;
+  }
+}

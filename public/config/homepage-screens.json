@@ -1,0 +1,584 @@
+{
+  "global": {
+    "platformName": "Yandex Market",
+    "subBrand": "跨境卖家门户与知识中心",
+    "editionBadge": "跨境招商与卖家智库",
+    "monochromeMediaFilter": false,
+    "officialRegisterUrl": "https://partner.market.yandex.com/welcome/crossborder_cn",
+    "officialPortalUrl": "https://partner.market.yandex.com/welcome/crossborder",
+    "advisorQrImage": null,
+    "advisorQrAlt": "Yandex Market 入驻顾问微信二维码",
+    "financeAdvisorQrImage": null,
+    "financeAdvisorQrAlt": "Yandex Market 供应链金融顾问微信二维码",
+    "financeAdvisorContact": null,
+    "financeAdvisorNote": "微信扫码对接生态金融顾问 · 7×24 小时测额响应",
+    "announcement": {
+      "enabled": false,
+      "expiresAt": null,
+      "label": "UPDATE",
+      "message": "",
+      "actionLabel": "查看详情",
+      "href": null
+    }
+  },
+  "screen1Hero": {
+    "enabled": true,
+    "eyebrow": "YANDEX MARKET FOR CROSS-BORDER SELLERS",
+    "headlinePrefix": "拓展俄语电商市场，",
+    "rotatingPhrases": [
+      "零保证金极速开店",
+      "直连 2000万+ 月活买家",
+      "Ozon · WB 目录一键迁移",
+      "每月 4 次人民币稳定结算"
+    ],
+    "subtitle": "依托 Yandex 搜索引擎与全俄生态流量导流，为中国跨境商家提供低门槛入驻、多模式仓配履约与高频人民币回款的一站式经营平台。",
+    "primaryCtaLabel": "立即入驻开店",
+    "secondaryCtaLabel": "探索卖家知识库",
+    "videoDesktopSrc": "/assets/media/market-desktop.mp4",
+    "videoMobileSrc": "/assets/media/market-mobile.mp4",
+    "videoLayout": "point-locked",
+    "videoMobilePosterSrc": "/assets/media/market-mobile.webp",
+    "videoPosterSrc": "/assets/media/market-desktop.webp",
+    "storyPipVideoSrc": "/assets/media/market-center.mp4",
+    "storyPipLabel": "了解平台生态",
+    "metrics": [
+      { "value": "2,000万+", "label": "平台月活跃买家规模" },
+      { "value": "0 押金", "label": "免流水 · 免入驻保证金" },
+      { "value": "4 次/月", "label": "固定节点人民币回款" },
+      { "value": "3,000 SKU", "label": "新店初始商品上架额度" }
+    ]
+  },
+  "screen2Tabs": {
+    "enabled": true,
+    "eyebrow": "01 / PLATFORM CAPABILITIES",
+    "intervalMs": 5200,
+    "items": [
+      {
+        "id": "entry",
+        "headline": "零门槛入驻全俄市场。",
+        "cards": [
+          {
+            "slotId": "S2-01A",
+            "ratio": "4:5 商业实景槽位",
+            "mediaHint": "建议替换为：俄罗斯城市消费者在 Yandex Market 自提点取件实景照",
+            "mediaSrc": null,
+            "chip": "流量底座",
+            "metric": "2,000万+ 月活覆盖全俄",
+            "caption": "依托 Yandex 核心搜索生态精准导流，触达俄罗斯全境高意向网购人群。",
+            "target": { "type": "article", "id": "start-0" },
+            "linkLabel": "了解平台生态"
+          },
+          {
+            "slotId": "S2-01B",
+            "ratio": "1:1 主体资质示意槽位",
+            "mediaHint": "建议替换为：跨境卖家工作室或快速签约办公实拍",
+            "mediaSrc": null,
+            "chip": "入驻门槛",
+            "metric": "企业 / 个体执照均可开店",
+            "caption": "中国大陆与中国香港存续满 1 个月营业执照即可申请，无需历史流水与押金。",
+            "target": { "type": "article", "id": "start-1" },
+            "linkLabel": "查看入驻条件"
+          },
+          {
+            "slotId": "S2-01C",
+            "ratio": "16:10 后台中文体验槽位",
+            "mediaHint": "建议替换为：卖家后台多语言控制台或经营增长看板实景图",
+            "mediaSrc": null,
+            "chip": "本地化后台",
+            "metric": "原生中文后台 · 10 分钟提交注册",
+            "caption": "卖家后台支持一键切换简体中文界面，配套完整中文图文操作指引。",
+            "target": { "type": "article", "id": "product-2" },
+            "linkLabel": "查看后台汉化设置"
+          }
+        ]
+      },
+      {
+        "id": "catalog",
+        "headline": "现有商品目录一键搬家。",
+        "cards": [
+          {
+            "slotId": "S2-02A",
+            "ratio": "4:5 热销商品槽位",
+            "mediaHint": "建议替换为：3C 数码 / 小家电 / 家居热销单品棚拍图",
+            "mediaSrc": null,
+            "chip": "API 跨平台集成",
+            "metric": "Ozon / Wildberries 直连导入",
+            "caption": "填写源平台 Client ID 与 API 密钥即可批量拉取既有俄区商品卡片与参数。",
+            "target": { "type": "article", "id": "product-0" },
+            "linkLabel": "查看一键迁品步骤"
+          },
+          {
+            "slotId": "S2-02B",
+            "ratio": "1:1 定价保护槽位",
+            "mediaHint": "建议替换为：卖家精细化选品与核算工作场景图",
+            "mediaSrc": null,
+            "chip": "独立定价权",
+            "metric": "自由开关源平台价格同步",
+            "caption": "支持按跨境链路成本独立定价，避免源平台调价导致被动跟价亏损。",
+            "target": { "type": "article", "id": "faq-2" },
+            "linkLabel": "了解价格同步机制"
+          },
+          {
+            "slotId": "S2-02C",
+            "ratio": "16:10 品牌合规槽位",
+            "mediaHint": "建议替换为：正规品牌授权商品包装与质检实景",
+            "mediaSrc": null,
+            "chip": "品牌保护",
+            "metric": "在线上传品牌授权与资质",
+            "caption": "后台内置标准化品牌证明文件管理通道，保障合规品牌卖家经营权益。",
+            "target": { "type": "article", "id": "brand-0" },
+            "linkLabel": "查看品牌授权指南"
+          }
+        ]
+      },
+      {
+        "id": "fulfillment",
+        "headline": "两种跨境履约自由组合。",
+        "cards": [
+          {
+            "slotId": "S2-03A",
+            "ratio": "4:5 国内集运仓槽位",
+            "mediaHint": "建议替换为：国内标准化揽收分拣仓打包扫描实景图",
+            "mediaSrc": null,
+            "chip": "FBS 中国直发",
+            "metric": "空运 / 陆空 / 陆运三档直发",
+            "caption": "出单后交国内揽收仓，零囤货压力启动全俄测款，支持单件 1 克进制透明计费。",
+            "target": { "type": "article", "id": "shipping-2" },
+            "linkLabel": "查看 FBS 直发与时效"
+          },
+          {
+            "slotId": "S2-03B",
+            "ratio": "1:1 轻小件专渠槽位",
+            "mediaHint": "建议替换为：跨境轻小件标准化包裹分拣实拍",
+            "mediaSrc": null,
+            "chip": "Extra Small 专渠",
+            "metric": "≤500g 且 ≤1500₽ 轻小件降本",
+            "caption": "针对高性价比轻小件商品支持独立专仓配置，显著优化低客单品类头程运费占比。",
+            "target": { "type": "article", "id": "logistics-2" },
+            "linkLabel": "查看轻小件专仓教程"
+          },
+          {
+            "slotId": "S2-03C",
+            "ratio": "16:10 边境保税仓槽位",
+            "mediaHint": "建议替换为：中俄口岸黑河边境仓货架与出库装车实景",
+            "mediaSrc": null,
+            "chip": "FBP 边境仓半托管",
+            "metric": "前置备货黑河口岸 · 支持 1210 退税",
+            "caption": "提前备货至中俄口岸边境仓，出单极速出境并支持非保税与 1210 出口退税双仓型。",
+            "target": { "type": "article", "id": "shipping-1" },
+            "linkLabel": "了解 FBP 入仓流程"
+          }
+        ]
+      },
+      {
+        "id": "settlement",
+        "headline": "高频人民币回款与营销增长。",
+        "cards": [
+          {
+            "slotId": "S2-04A",
+            "ratio": "4:5 资金周转槽位",
+            "mediaHint": "建议替换为：财务结算报表或跨境企业经营实景",
+            "mediaSrc": null,
+            "chip": "资金周转效率",
+            "metric": "每月 4 / 12 / 20 / 28 日固定结算",
+            "caption": "将自然月划分为 4 个签收结算周期，满 4,000 元人民币即可发起回款。",
+            "target": { "type": "article", "id": "finance-0" },
+            "linkLabel": "查看回款周期表"
+          },
+          {
+            "slotId": "S2-04B",
+            "ratio": "1:1 积分抵扣槽位",
+            "mediaHint": "建议替换为：大促活动商品前台曝光展示实景",
+            "mediaSrc": null,
+            "chip": "平台补贴机制",
+            "metric": "平台折扣补偿积分自动抵扣",
+            "caption": "平台发放的促销补贴积分可直接自动抵扣佣金、曝光推广与尾程配送费用。",
+            "target": { "type": "article", "id": "finance-5" },
+            "linkLabel": "了解积分抵扣规则"
+          },
+          {
+            "slotId": "S2-04C",
+            "ratio": "16:10 促销引擎槽位",
+            "mediaHint": "建议替换为：Bestsellers 爆款活动专题视觉画面",
+            "mediaSrc": null,
+            "chip": "营销放大器",
+            "metric": "Bestsellers 大促与 Boost 推广",
+            "caption": "结合平台官方活动日历与按效果付费推广工具，加速新品冷启动打爆。",
+            "target": { "type": "article", "id": "marketing-0" },
+            "linkLabel": "查看营销推广入口"
+          }
+        ]
+      }
+    ]
+  },
+  "screen3Bento": {
+    "enabled": true,
+    "eyebrow": "02 / CENTRALIZED OPERATIONS",
+    "heading": "一套后台。全局掌控。",
+    "subheading": "从跨平台商品搬家、全链路流量与积分协同，到每月四次透明人民币账单，核心经营动作清晰可控。",
+    "cards": [
+      {
+        "id": "migration",
+        "type": "migration",
+        "title": "跨平台商品目录秒级导入",
+        "description": "内置 Ozon 与 Wildberries 目录迁移器，支持最高 3,000 SKU 初始额度同步与独立价格保护开关。",
+        "linkLabel": "查看目录导入指南",
+        "target": { "type": "article", "id": "product-0" }
+      },
+      {
+        "id": "orbit",
+        "type": "orbit",
+        "title": "流量、仓配与积分一体化协同",
+        "description": "搜索导流、促销补贴积分、多模式库存与财务账单在同一中枢实时联动，自动抵扣经营成本。",
+        "linkLabel": "查看全站运营指南",
+        "target": { "type": "library" }
+      },
+      {
+        "id": "payout",
+        "type": "payout",
+        "title": "每月 4 次人民币周期结算",
+        "description": "采用紧凑的周度签收核算节奏（4 / 12 / 20 / 28 日），后台实时追踪等待付款、已发送与已转账状态。",
+        "linkLabel": "查看结算与账单说明",
+        "target": { "type": "article", "id": "finance-0" }
+      }
+    ]
+  },
+  "screen4Fulfillment": {
+    "enabled": true,
+    "eyebrow": "03 / CROSS-BORDER FULFILLMENT NETWORK",
+    "heading": "两种跨境履约，适配不同增长阶段",
+    "subheading": "单个店铺支持多仓并行配置。前期用 FBS 中国直发零囤货测款，跑出稳定爆款后平滑升级至 FBP 边境仓半托管提速。",
+    "modes": [
+      {
+        "id": "fbs",
+        "code": "MODE 01 · FBS CROSS-BORDER",
+        "name": "FBS 中国直发",
+        "shortDesc": "出单后发往国内揽收仓，零囤货压力启动全俄测款",
+        "routeCode": "CN (SZ / YW / DG) ➔ RU",
+        "badge": "新店激活首选",
+        "transit": "5 – 20 天",
+        "transitNote": "空运特快 5-10 天 / 陆空 8-13 天 / 陆运经济 15-20 天",
+        "stockLocation": "中国境内自有仓 / 一件代发（交国内集运揽收点）",
+        "feeStructure": "1 克进制按实重计费；≤500g 且 ≤1500₽ 可走超级轻小件专渠",
+        "bestFor": "无货源测款、多 SKU 铺货及首次完成店铺激活的新卖家",
+        "cameraTarget": { "lat": 38, "lon": 92 },
+        "routes": [
+          { "from": [22.54, 114.05], "to": [55.75, 37.61] },
+          { "from": [29.3, 120.07], "to": [55.75, 37.61] },
+          { "from": [29.3, 120.07], "to": [55.0, 82.93] }
+        ],
+        "target": { "type": "article", "id": "shipping-2" },
+        "actionLabel": "查看 FBS 直发与仓库配置"
+      },
+      {
+        "id": "fbp",
+        "code": "MODE 02 · FBP SEMI-MANAGED",
+        "name": "FBP 边境仓半托管",
+        "shortDesc": "前置备货中俄口岸边境仓，出单即刻出境派送",
+        "routeCode": "CN-RU BORDER (HEIHE) ➔ RU",
+        "badge": "爆款提速",
+        "transit": "口岸极速出仓",
+        "transitNote": "省去国内揽收干线耗时，支持 1210 保税退税与非保税双仓",
+        "stockLocation": "黑龙江黑河中俄边境仓（提前批量备货入仓）",
+        "feeStructure": "标准 6×4 商品条码与外箱交接单入仓，后台实时监控销售库存",
+        "bestFor": "已有稳定出单爆款、服饰配饰及追求更高前台转化率的成长型卖家",
+        "cameraTarget": { "lat": 52, "lon": 88 },
+        "routes": [
+          { "from": [50.24, 127.52], "to": [55.75, 37.61] },
+          { "from": [50.24, 127.52], "to": [59.93, 30.33] },
+          { "from": [50.24, 127.52], "to": [55.0, 82.93] }
+        ],
+        "target": { "type": "article", "id": "shipping-1" },
+        "actionLabel": "查看 FBP 备货与入仓标准"
+      }
+    ]
+  },
+  "screen5Finance": {
+    "enabled": true,
+    "eyebrow": "04 / SUPPLY CHAIN FINANCE",
+    "partnerLabel": "合规生态供应链金融伙伴提供资金支持",
+    "heading": "供应链金融 · 已发货即提前回款",
+    "subheading": "大陆企业 Yandex Market 跨境店凭「已发货待结算回款」核额，约 8 成授信、最快当天放款至企业对公户。",
+    "scopePills": [
+      "主体：大陆企业对公放款",
+      "依据：已发货待结算回款约 8 成",
+      "期限：3 个月（优质可无还本续期）",
+      "以资金方风控终审为准"
+    ],
+    "primaryCtaLabel": "立即测额与资质自检",
+    "secondaryCtaLabel": "查看完整要素与资料清单",
+    "thresholdSummary": "大陆存续企业 · 实控人 ≤ 50 岁（实控人及配偶担保）· 店铺经营 ≥ 3 个月 · 月 GMV > 10 万 · 平均评分 ≥ 4 分 · 无生效处罚",
+    "highlights": [
+      {
+        "value": "约 8 成",
+        "tag": "额度无上限",
+        "title": "按已发货待结算核额",
+        "desc": "随店铺待结算回款规模增长，不设硬性授信上限。"
+      },
+      {
+        "value": "当天到账",
+        "tag": "CNY 对公户",
+        "title": "终审通过极速放款",
+        "desc": "人民币直达大陆企业对公账户，及时补货不断链。"
+      },
+      {
+        "value": "8%+1%起",
+        "tag": "按日计息",
+        "title": "3 个月期 · 优质可续期",
+        "desc": "放款前付 1% 起服务费，到期一次性还本付息；表现良好可无还本续用 3 个月。"
+      },
+      {
+        "value": "7×24h",
+        "tag": "全天候响应",
+        "title": "大促窗口夜间不打烊",
+        "desc": "全天候对接核额初审，提前锁定旺季备货资金。"
+      }
+    ],
+    "calculator": {
+      "defaultPendingRmb": 1000000,
+      "minPendingRmb": 100000,
+      "maxPendingRmb": 10000000,
+      "stepRmb": 50000,
+      "presets": [200000, 500000, 1000000, 3000000, 5000000],
+      "advanceRatio": 0.8,
+      "annualRate": 0.08,
+      "serviceFeeRate": 0.01,
+      "termMonths": 3,
+      "disclaimer": "测算基于「已发货待结算回款约 8 成、年化 8% + 1% 服务费起、3 个月按日计息」基准口径，实际核定额度、综合费率及续期政策以资金方风控终审为准。"
+    },
+    "flowSteps": [
+      {
+        "step": "01",
+        "phase": "发货成单",
+        "title": "已发货订单形成可核额回款基数",
+        "rule": "已发货订单占比 ≥ 60% · 每日订单无连续下降",
+        "detail": "凭店铺已发货订单与平台待结算货款申请，无需房产等重资产抵押。"
+      },
+      {
+        "step": "02",
+        "phase": "授权初审",
+        "title": "提交征信流水 + 开通店铺管理员子账号",
+        "rule": "企业 6 月流水 · 实控人 3 月流水及近 1 月征信",
+        "detail": "线上核验企业主体纳税信用与近 3 个月店铺真实 GMV、评分及妥投表现。"
+      },
+      {
+        "step": "03",
+        "phase": "监管放款",
+        "title": "变更线上资金监管户，当天到账约 8 成",
+        "rule": "放款前付 1% 起服务费 · CNY 放款至企业对公户",
+        "detail": "结算提现户变更为线上微众监管户；终审通过最快当天到账。"
+      },
+      {
+        "step": "04",
+        "phase": "周期续用",
+        "title": "正常回款不截留，到期可无还本续期 3 个月",
+        "rule": "3 个月一次性还本付息 · 触发风控线优先抵扣",
+        "detail": "未触发风控时期间回款转回商家指定户；到期表现良好经评估可只还息续用本金。"
+      }
+    ],
+    "cases": [
+      {
+        "id": "case-matrix",
+        "tag": "百店矩阵续期",
+        "badge": "20 家主体 · 100 家店铺",
+        "title": "月回款 100 万核批 80 万，3 个月到期可只还息续用",
+        "pendingRmb": 1000000,
+        "creditLabel": "月回款 100 万 ➔ 核批 80 万",
+        "challenge": "某电脑及数码类目大卖控制 20 家企业、100 家店铺，合计月回款 100 万元，需集中资金统一备货。",
+        "solution": "全部合作主体统一注册并开通店铺子账号初审，终审获批 80 万额度（期限 3 个月），缴 8,000 元服务费后放款。",
+        "outcome": "期间未触发风控，使用 3 个月到期利息 1.6 万元；店铺表现良好，经评估可只还利息续用本金 3 个月。",
+        "ledger": [
+          { "label": "主体与规模", "value": "20 家企业 · 100 家店铺 · 合计月回款 100 万元" },
+          { "label": "终审与服务费", "value": "核批 80 万额度（约 8 成），放款前缴 8,000 元服务费" },
+          { "label": "期限与利息", "value": "3 个月期限，到期还本 80 万 + 利息 1.6 万（年化 8% 基准）" },
+          { "label": "续期结果", "value": "未触发风控红线且表现良好，可只还息继续使用本金 3 个月" }
+        ],
+        "metrics": [
+          { "label": "合计月回款", "value": "100 万" },
+          { "label": "终审额度", "value": "80 万" },
+          { "label": "服务费 / 3月息", "value": "8,000 / 1.6 万" }
+        ]
+      },
+      {
+        "id": "case-3c",
+        "tag": "3C 数码大卖",
+        "badge": "年 GMV 1,000万 ➔ 5,000万",
+        "title": "500 万待结算回款获批 400 万，支撑年度 GMV 翻倍",
+        "pendingRmb": 5000000,
+        "creditLabel": "待结算 500 万 ➔ 单笔 400 万",
+        "challenge": "该 3C 卖家年 GMV 从 1,000 万增长至 5,000 万，已发货及平台待结算货款沉淀 500 万，采购与经营出现资金缺口。",
+        "solution": "以 500 万待结算货款申请提前回款，单笔获批 400 万人民币周转资金直达对公账户。",
+        "outcome": "及时补足旺季核心 SKU 采购缺口，顺畅达成年度 GMV 翻倍目标。",
+        "ledger": [
+          { "label": "店铺规模", "value": "3C 跨境卖家，年 GMV 从 1,000 万扩张至 5,000 万" },
+          { "label": "沉淀货款", "value": "已发货及平台待结算货款沉淀达 500 万元" },
+          { "label": "单笔放款", "value": "按约 8 成比例单笔获批 400 万元人民币周转资金" },
+          { "label": "经营成效", "value": "补齐采购与日常现金流缺口，达成年度 GMV 翻倍目标" }
+        ],
+        "metrics": [
+          { "label": "待结算沉淀", "value": "500 万" },
+          { "label": "单笔获批额度", "value": "400 万" },
+          { "label": "经营成效", "value": "年 GMV 翻倍" }
+        ]
+      },
+      {
+        "id": "case-outdoor",
+        "tag": "户外爆单应急",
+        "badge": "突发爆单 · 当天回笼",
+        "title": "凭已发货订单当天回笼资金，提前半年完成营收目标",
+        "pendingRmb": 1200000,
+        "creditLabel": "已发货即提款 · 化解断链",
+        "challenge": "店内户外单品突发爆单，自有资金不足以同步支付上游工厂货款与头程物流费用。",
+        "solution": "无需等待常规平台结算账期，凭已发货订单申请提前回款，当天资金到账覆盖排产与物流支出。",
+        "outcome": "守住爆单转化窗口、化解供应链断链风险，提前半年达成年度营收目标。",
+        "ledger": [
+          { "label": "触发场景", "value": "户外用品核心单品突发爆单，供应商货款与物流费告急" },
+          { "label": "申请依据", "value": "凭已发货订单直接申请，无需等待漫长平台账期结算" },
+          { "label": "放款时效", "value": "终审通过最快当天到账企业对公户，迅速补齐备货资金" },
+          { "label": "经营成效", "value": "化解供应链断货风险，提前半年完成公司全年营收目标" }
+        ],
+        "metrics": [
+          { "label": "申请依据", "value": "已发货订单" },
+          { "label": "到账时效", "value": "最快当天" },
+          { "label": "经营成效", "value": "提前半年达标" }
+        ]
+      }
+    ],
+    "productSpecs": [
+      { "label": "融资主体", "value": "中国大陆企业" },
+      { "label": "适用平台", "value": "Yandex Market 跨境店" },
+      { "label": "放款币种", "value": "人民币（CNY）" },
+      { "label": "放款方式", "value": "放款至申请企业对公账户" },
+      { "label": "融资额度", "value": "已发货待结算回款金额的 8 成左右，额度无上限", "highlight": true },
+      { "label": "融资期限", "value": "3 个月（经营表现良好经风控评估可续期 3 个月，期间无需归还本金）" },
+      { "label": "利率定价", "value": "年化 8% + 1% 服务费起，按日计息，放款前支付服务费，3 个月到期一次性还本付息", "highlight": true },
+      { "label": "担保方式", "value": "实控人及配偶（如有）提供担保" },
+      { "label": "响应与到账", "value": "7×24 小时响应，风控终审通过后最快当天放款到账" },
+      { "label": "资金提供方", "value": "合规生态供应链金融伙伴（具体出资机构与协议条款在对接测额时披露，以终审为准）" }
+    ],
+    "riskValidityRules": [
+      "每日销售订单未出现明显且连续下降；",
+      "已发货订单占比总订单不低于 60%；",
+      "店铺未出现被平台处罚、警告等显著风险运营事故。"
+    ],
+    "repaymentRules": [
+      {
+        "title": "正常经营状态（不截留日常回款，优质可续期）",
+        "body": "Yandex Market 店铺授权开通管理员子账号，并将支付收款账户变更为线上开立的资金监管账户（如合作银行微众监管户），资金方监管融资期间全部货款回款。融资期间如未触发「额度有效性」条款，资金方会将期间回款转至商家指定银行账户。3 个月到期后一次性还本付息；如店铺表现良好，经风控评估可继续延长使用 3 个月，期间无需归还本金。"
+      },
+      {
+        "title": "风控触发情形（触发额度有效性红线）",
+        "body": "若融资期间店铺触发上述任意一条「额度有效性」条件，资金方有权依据风控评估，将监管账户内的店铺回款优先用于提前偿还本金与利息。"
+      }
+    ],
+    "eligibilityEnterprise": [
+      "申请企业存续 / 在业，未被列入经营异常名录，正常纳税，无拖欠、欠缴或非正常纳税记录；",
+      "企业及实控人均无当前逾期，五级分类正常，当前不存在被执行、失信被执行、限制高消费或借贷合同纠纷记录，在合作资金方不存在历史逾期、催收及黑名单 / 关注名单记录；",
+      "担保人年龄需在 18–70 岁之间，实控人年龄额外要求 50 岁以下（实控人及配偶如有需共同担保）。"
+    ],
+    "eligibilityStore": [
+      "Yandex Market 店铺经营时长 ≥ 3 个月；",
+      "店铺经营状态正常，且当前无正在生效中的平台处罚；",
+      "店铺月度经营 GMV > 10 万人民币；",
+      "店铺所有商品当前平均评分 ≥ 4 分；",
+      "历史订单有效签收 / 妥投表现达标（参考同类俄语跨境平台 ≥ 50% 基准，具体按 Yandex Market 店铺指标终审评估）。"
+    ],
+    "quickChecks": [
+      { "id": "cn-enterprise", "label": "大陆存续企业，正常纳税且无逾期、失信或执行记录" },
+      { "id": "age-guarantor", "label": "实控人年龄 50 岁以下（担保人 18–70 岁），可配合实控人及配偶担保" },
+      { "id": "store-age", "label": "Yandex Market 跨境店经营满 3 个月且无生效处罚" },
+      { "id": "store-gmv", "label": "店铺月度 GMV > 10 万人民币" },
+      { "id": "store-quality", "label": "商品平均评分 ≥ 4 分，且有效签收 / 妥投表现良好" }
+    ],
+    "requiredDocs": [
+      {
+        "group": "01 / 实控人及配偶资料",
+        "items": [
+          "实控人身份证件",
+          "实控人近 1 个月个人征信报告",
+          "实控人近 3 个月个人银行流水",
+          "结婚证、配偶身份证及配偶近 1 个月征信报告（已婚需提供）"
+        ]
+      },
+      {
+        "group": "02 / 其他担保人资料（如有）",
+        "items": [
+          "其他担保人身份证件",
+          "其他担保人近 1 个月个人征信报告"
+        ]
+      },
+      {
+        "group": "03 / 申请企业经营资料",
+        "items": [
+          "申请企业近 6 个月银行对公账户流水",
+          "合作店铺管理员子账号授权（用于风控初审验证经营与发货数据）"
+        ]
+      }
+    ]
+  },
+  "screen5QuickStart": {
+    "enabled": true,
+    "eyebrow": "05 / QUICK ONBOARDING",
+    "heading": "三步开启 Yandex Market 店铺",
+    "subheading": "点击右侧步骤预览核心配置环节，或直接进入卖家知识库查阅分步高清图文教程。",
+    "steps": [
+      {
+        "number": "01",
+        "title": "10 分钟创建卖家账户",
+        "summary": "使用 Yandex ID 登录跨境入驻通道，国家与仓库选 China，在后台「法律信息」提交英文企业名称、存续满 1 个月的营业执照与法人身份证件。",
+        "mediaSrc": null,
+        "wireframeType": "register",
+        "windowTitle": "partner.market.yandex.com · 法律信息与主体核验",
+        "statusBadge": "约 10 分钟完成提交",
+        "fields": [
+          { "label": "注册国家与初始仓", "value": "China · 企业 / 个体工商户存续满 1 个月" },
+          { "label": "组织机构名称格式", "value": "标准英文公司名称 (如 xxx Supply Chain Co., LTD)" },
+          { "label": "资质扫描件上传", "value": "营业执照彩色件 + 法人身份证正反面 (≤10MB)" }
+        ],
+        "footnote": "核验通过后即可在「帐户和商店」获取专属 Business ID 与 Shop ID",
+        "target": { "type": "article", "id": "start-2" },
+        "guideLabel": "查看 10 步注册图文详解"
+      },
+      {
+        "number": "02",
+        "title": "上传首件商品并配置 FBS 仓库",
+        "summary": "手动发布或从 Ozon / Wildberries 一键导入至少 1 款商品；优先创建 FBS 直发仓库、选择就近揽收服务点并填入商品库存。",
+        "mediaSrc": null,
+        "wireframeType": "warehouse",
+        "windowTitle": "partner.market.yandex.com · 仓库与商品库存配置",
+        "statusBadge": "店铺激活必经项",
+        "fields": [
+          { "label": "商品目录就绪", "value": "至少上传 1 个合规商品（确认是否关闭源平台价格同步）" },
+          { "label": "初始激活仓库模式", "value": "优先设置 FBS 直发仓（日处理上限默认 80 单，可按需调整）" },
+          { "label": "交付点与备货计划", "value": "匹配最近揽收点 · 配置每周实际发货工作日历并添加库存" }
+        ],
+        "footnote": "店铺通过 FBS 激活成功后，可随时增设 FBP 边境仓半托管",
+        "target": { "type": "article", "id": "shipping-3" },
+        "guideLabel": "查看 FBS 仓库 5 步配置指南"
+      },
+      {
+        "number": "03",
+        "title": "绑定人民币结算通道并激活销售",
+        "summary": "在后台完成支付伙伴选择与商家协议签署，待平台质量部门自动检测通过后即刻解锁全俄前台销售与营销权限。",
+        "mediaSrc": null,
+        "wireframeType": "activate",
+        "windowTitle": "partner.market.yandex.com · 合同生效与店铺激活看板",
+        "statusBadge": "人民币 CNY 结算",
+        "fields": [
+          { "label": "后台四步激活待办", "value": "合同签约 ✓  ➔  商品上传 ✓  ➔  FBS 仓库与库存 ✓  ➔  正式销售" },
+          { "label": "回款币种与起结额", "value": "支持人民币 (CNY) 结算 · 单笔满 ¥4,000 即可发起提现" },
+          { "label": "固定账单与到账日", "value": "每月 4 / 12 / 20 / 28 日生成周期回款（延期 1 周 T+7 计划）" }
+        ],
+        "footnote": "上架前建议先通过类目佣金与运费工具完成三步定价利润校验",
+        "target": { "type": "article", "id": "start-5" },
+        "guideLabel": "查看店铺激活与收款配置"
+      }
+    ],
+    "closingBanner": {
+      "heading": "准备好在俄语市场开启新增长了吗？",
+      "description": "立即自助提交开店申请，或进入卖家知识库使用离线智能问答与全套实操工具。",
+      "primaryLabel": "立即入驻开店",
+      "secondaryLabel": "进入卖家知识库"
+    }
+  }
+}
